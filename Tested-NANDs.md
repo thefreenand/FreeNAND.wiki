@@ -20,16 +20,10 @@ _Hangs on a white or black screen_
 * 1.4E_DEV (Tested by Zayne64, PANDA DSi NAND)
 
 # Error: 1-2435-8325 (Invalid signature or partition type in MBR, invalid starting LBA.)
-_Usually happens if the CID and ConsoleID don't match, which means your Source NAND dosen't match up with the DSi you are using the Freed NAND on. Use the correct NAND peepz!_
-
-None
+If you get this error, either stop pirating NANDs (you thief) or your source NAND is from another system (which means find the right one).
 
 # Error: 2-2435-8325 (Invalid Firmware)
-_This error shouldn't appear using FreeNAND, if it does, you may be using an illegitimate (fake) version of FreeNAND Manager and should download the official one from this repository to stop malware getting in your system or your NANDs getting stolen._
-
-None
+This error shouldn't appear using FreeNAND, if it does, you may be using an illegitimate (fake) version of FreeNAND Manager and should download the official one from this repository to stop malware getting in your system or your NANDs getting stolen.
 
 # Error: 3-2435-8325 (DSi Menu integrity checks failed)
-_This error shouldn't appear using FreeNAND, if it does, you may be using an illegitimate (fake) version of FreeNAND Manager and should download the official one from this repository to stop malware getting in your system or your NANDs getting stolen._
-
-None
+This error shouldn't appear using FreeNAND, if it does, you may be using an illegitimate (fake) version of FreeNAND Manager and should download the official one from this repository to stop malware getting in your system or your NANDs getting stolen.
