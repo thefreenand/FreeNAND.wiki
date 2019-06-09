@@ -3,6 +3,7 @@ These following NAND versions have been tested
 # Working
 _Works without problem_
 
+* 1.2E (Tested by Zayne64)
 * 1.4J_KST (Tested by Zayne64, Classroom DSi NAND)
 * 1.4.5E (Tested by Zayne64)
 * 1.4.3E (Tested by Zayne64)
