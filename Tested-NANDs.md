@@ -20,6 +20,11 @@ _Hangs on a white or black screen_
 
 * 1.4E_DEV (Tested by Zayne64, PANDA DSi NAND)
 
+# Can't patch
+_HiyaCFW refuses to install on these NANDs stopping FreeNAND from working as it requires HiyaCFW._
+
+* 1.4.6C (Tested by Zayne64)
+
 # Error: 1-2435-8325 (Invalid signature or partition type in MBR, invalid starting LBA.)
 If you get this error, either stop pirating NANDs (you thief) or your source NAND is from another system (which means find the right one).
 
